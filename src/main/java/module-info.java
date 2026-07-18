@@ -1,4 +1,4 @@
-module org.fara7.smartrecruitmentsystem {
+module com.fara7.smartrecruitmentsystem {
     requires javafx.controls;
     requires javafx.fxml;
 
